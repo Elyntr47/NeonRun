@@ -1,21 +1,19 @@
-# NeonDrift v1.1.0
+# NeonDrift v1.2.0
 
-Gerçekçi yüksek çözünürlüklü gece otoyolu drift yarış oyunu (Android, saf Java + `Canvas`, SHA-256 doğrulamalı HTTPS OTA güncelleme destekli).
+Gerçekçi şehir otoyolu drift yarış oyunu (Android, saf Java + `Canvas`, SHA-256 doğrulamalı HTTPS OTA ve otomatik güncelleme bildirimi destekli).
 
 **Yapan kişi:** Enes Sayar  
 **GitHub Deposu (varsayılan OTA kaynağı):** `https://github.com/Elyntr47/NeonDrift`  
-**Paket adı (debug):** `com.enes.neondrift.debug` (`versionCode 10100`, `versionName 1.1.0`, `minSdk 23`, `targetSdk 34`)
+**Paket adı (debug):** `com.enes.neondrift.debug` (`versionCode 10200`, `versionName 1.2.0`, `minSdk 23`, `targetSdk 34`)
 
-## v1.1.0 Yenilikleri
-- **Gerçekçi Native Çözünürlüklü Grafik Motoru (`RealisticScene`):** Piksel motoru tamamen kaldırıldı; doğrudan cihazın tam çözünürlüğünde anti-aliased çizim yapılır.
-- **Gerçekçi Asfalt & Yol:** Prosedürel `128×128` agrega dokulu asfalt (`BitmapShader`), lastik aşınma izleri, ıslak yol yansımaları, çelik bariyerler ve perspektif şerit çizgileri.
-- **Çok Katmanlı Apartmanlar & Şehir Silueti:** Balkonlu kat çizgileri, çatı korkulukları, asansör kuleleri, yanıp sönen kırmızı ikaz lambalı antenler, sıcak/amber/mavi yanan oda pencereleri ve ufuk sisi.
-- **Hacimsel Işıklandırma:** Asfalta düşen sokak lambası ışık havuzları, uzun far huzmeleri, LED stop parıltısı ve polis aracında dönüşümlü kırmızı/mavi çakar yansıması (Ayarlar'dan **Dinamik ışıklandırma** aç/kapa yapılabilir).
-- **Metalik Gövdeli Araçlar:** Eğimli drift fiziği, kavisli cam yansımaları, karbon spoiler, çift krom egzoz, Nitro plazma alevleri, saydam kalkan küresi ve lastik dumanı.
-- **4 Gerçekçi Ortam:** `Gece Şehri`, `Yağmurlu Otoyol`, `Gün Batımı Sahili`, `Şafak Otoyolu`.
+## v1.2.0 Yenilikleri
+- **Sağda ve Solda 3D Apartmanlar (`RealisticScene`):** Yolun her iki yanında kaldırım dışında perspektifle yaklaşan 2 yüzlü 3D apartman blokları; balkon çıkıntıları, çatılar, dükkan tenteleri, gündüz cam yansıması ve gece sıcak/soğuk ışıklı odalar.
+- **Kaldırımlarda Yürüyen Yayalar:** Hem sağ hem sol beton kaldırımda animasyonlu yürüyen yayalar (gölge, farklı kıyafetler ve **Yağmurlu Otoyol** haritasında renkli şemsiyeler!).
+- **Gündüz, Sabah, Gün Batımı ve Gece:** Ana menüden tek dokunuşla veya **Ayarlar → Günün saati** satırından değiştirilebilir; gökyüzü, asfalt parlaklığı, sokak lambaları ve araba farları otomatik uyum sağlar.
+- **Yeni Güncelleme Bildirimi (`UpdateNotificationHelper` + `UpdateManager.checkSilent`):** Uygulama açılışında arka planda sessizce `Elyntr47/NeonDrift` kontrol edilir. Yeni sürüm varsa Android bildirimi gönderilir ve ana menüde tıklanabilir **Yeni sürüm hazır — Güncelle** şeridi çıkar. Bildirime dokununca doğrudan OTA indirme penceresi açılır.
 
 ## GitHub Release / OTA Kurulumu
-`Elyntr47/NeonDrift` deposunda **Releases → v1.1.0** içine şu **3 dosyayı** isimlerini değiştirmeden yükle:
+`Elyntr47/NeonDrift` deposunda **Releases → v1.2.0** içine şu **3 dosyayı** isimlerini değiştirmeden yükle:
 - `NeonDrift-debug.apk`
 - `update-manifest.sample.json`
 - `NeonDrift-source.zip`

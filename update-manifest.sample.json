@@ -1,8 +1,8 @@
 {
-  "version_code": 10100,
-  "version_name": "1.1.0",
-  "changelog_tr": "• Piksel grafikler kaldırıldı; gerçekçi yüksek çözünürlüklü anti-aliased grafik motoruna geçildi\n• Gerçek agrega dokulu asfalt, tekerlek izleri, ıslak yol yansımaları ve çelik bariyerler\n• Balkonlu, çatılı ve sıcak/soğuk ışıklı odalı çok katmanlı apartmanlar ve şehir silueti\n• Hacimsel sokak lambaları, far huzmeleri, LED stop parıltısı ve metalik yansımalı arabalar\n• 4 gerçekçi ortam (Gece Şehri, Yağmurlu Otoyol, Gün Batımı Sahili, Şafak Otoyolu) ve lastik dumanı",
-  "changelog_en": "• Replaced pixel graphics with a full native-resolution realistic anti-aliased rendering engine\n• Granular asphalt texture, tire-wear tracks, wet-road reflections and metallic guardrails\n• Multi-layered apartment buildings with balconies, penthouses and varied warm/cool lit rooms\n• Volumetric streetlights, headlight cones, LED taillight blooms and sculpted metallic cars\n• 4 realistic environments (Midnight City, Rainy Highway, Sunset Coast, Dawn Express) with tire smoke",
-  "apk_url": "https://github.com/Elyntr47/NeonDrift/releases/download/v1.1.0/NeonDrift-debug.apk",
-  "sha256": "5581fce282e818e32e7810f8f5d8a23ce6a98be6cf0f6209fc66bd89a6f8fa68"
+  "version_code": 10200,
+  "version_name": "1.2.0",
+  "changelog_tr": "• Yolun hem sağında hem solunda perspektif 3D apartmanlar, balkonlar, dükkan tenteleri ve beton kaldırımlar\n• Her iki kaldırımda yürüyen animasyonlu yayalar (yağmurlu haritada renkli şemsiyeli!)\n• Gündüz, Sabah, Gün Batımı ve Gece seçenekleri (ana menüde tek dokunuş ve Ayarlar'da)\n• Otomatik güncelleme kontrolü: yeni sürüm çıktığında Android bildirimi + ana menüde uyarı banner'ı",
+  "changelog_en": "• 3D-perspective realistic apartments with balconies, storefronts and raised concrete sidewalks on BOTH sides of the road\n• Animated pedestrians strolling on both sidewalks (with colorful umbrellas in Rainy Highway!)\n• Selectable Day, Morning, Sunset and Night lighting modes (1-tap on main menu & in Settings)\n• Proactive update alerts: automatic background check with Android system notification + clickable main-menu banner",
+  "apk_url": "https://github.com/Elyntr47/NeonDrift/releases/download/v1.2.0/NeonDrift-debug.apk",
+  "sha256": "84ec768dc02761d592da86c3aafade34b3586d2ffa04eaec68f3337388bc5a6f"
 }
