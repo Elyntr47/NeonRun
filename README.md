@@ -1,32 +1,26 @@
-# NeonDrift v1.0.0
+# NeonDrift v1.1.0
 
-Retro synthwave piksel sanatlı sonsuz drift yarış oyunu (Android, saf Java + `Canvas`, SHA-256 doğrulamalı HTTPS OTA güncelleme destekli).
+Gerçekçi yüksek çözünürlüklü gece otoyolu drift yarış oyunu (Android, saf Java + `Canvas`, SHA-256 doğrulamalı HTTPS OTA güncelleme destekli).
 
 **Yapan kişi:** Enes Sayar  
 **GitHub Deposu (varsayılan OTA kaynağı):** `https://github.com/Elyntr47/NeonDrift`  
-**Paket adı (debug):** `com.enes.neondrift.debug` (`versionCode 10000`, `versionName 1.0.0`, `minSdk 23`, `targetSdk 34`)
+**Paket adı (debug):** `com.enes.neondrift.debug` (`versionCode 10100`, `versionName 1.1.0`, `minSdk 23`, `targetSdk 34`)
 
-## Özellikler
-- **El yapımı piksel-art synthwave grafikler (`PixelSprites`):** `180×PH` sanal piksel tuvalde keskin nearest-neighbor ölçekleme, 20:9'a kadar tam ekran ve isteğe bağlı CRT tarama çizgileri.
-- **4 farklı harita / biyom:** `Gece Otoyolu`, `Yağmurlu Neo-Tokyo`, `Kızıl Çöl`, `Hiper Izgara`.
-- **6 seçilebilir piksel araç (`DriftData`):** `RX-88 Pulse`, `Kuro-V8`, `Solar GT`, `Ghost-X`, `Viper-09`, `Omega-99`.
-- **Oynanış:** Yakın geçiş kombosu (`x8`), `%100` dolunca **Nitro Overdrive** (araç patlatarak geçme), **Kalkan**, her satırda en az 1 ulaşılabilir güvenli şerit.
-- **Prosedürel synthwave sesler (`SoundSynth`):** Harici ses dosyası olmadan sentezlenen ses efektleri.
-- **OTA Güncelleyici (`UpdateManager` + `LocalApkProvider`):**
-  - **Ayarlar → OTA güncelleme** satırından yeni sürüm kontrolü.
-  - GitHub API `403` hız sınırı veya eski etiket durumunda önbelleksiz raw `update.json` yedeklerini dener.
-  - HTML/geçersiz dosya reddi (`Content-Type` + ZIP başlık kontrolü), akış sırasında SHA-256 doğrulama, paket adı / `versionCode` / imza kontrolü ve `ACTION_INSTALL_PACKAGE` yedeği.
-  - **Ayarlar → Manifest adresi** üzerinden özel HTTPS URL girilebilir.
+## v1.1.0 Yenilikleri
+- **Gerçekçi Native Çözünürlüklü Grafik Motoru (`RealisticScene`):** Piksel motoru tamamen kaldırıldı; doğrudan cihazın tam çözünürlüğünde anti-aliased çizim yapılır.
+- **Gerçekçi Asfalt & Yol:** Prosedürel `128×128` agrega dokulu asfalt (`BitmapShader`), lastik aşınma izleri, ıslak yol yansımaları, çelik bariyerler ve perspektif şerit çizgileri.
+- **Çok Katmanlı Apartmanlar & Şehir Silueti:** Balkonlu kat çizgileri, çatı korkulukları, asansör kuleleri, yanıp sönen kırmızı ikaz lambalı antenler, sıcak/amber/mavi yanan oda pencereleri ve ufuk sisi.
+- **Hacimsel Işıklandırma:** Asfalta düşen sokak lambası ışık havuzları, uzun far huzmeleri, LED stop parıltısı ve polis aracında dönüşümlü kırmızı/mavi çakar yansıması (Ayarlar'dan **Dinamik ışıklandırma** aç/kapa yapılabilir).
+- **Metalik Gövdeli Araçlar:** Eğimli drift fiziği, kavisli cam yansımaları, karbon spoiler, çift krom egzoz, Nitro plazma alevleri, saydam kalkan küresi ve lastik dumanı.
+- **4 Gerçekçi Ortam:** `Gece Şehri`, `Yağmurlu Otoyol`, `Gün Batımı Sahili`, `Şafak Otoyolu`.
 
 ## GitHub Release / OTA Kurulumu
-Yeni repo adını `Elyntr47/NeonDrift` olarak açtıysan **Releases → Draft a new release** (`v1.0.0` etiketi) içine şu **3 dosyayı** yükle:
+`Elyntr47/NeonDrift` deposunda **Releases → v1.1.0** içine şu **3 dosyayı** isimlerini değiştirmeden yükle:
 - `NeonDrift-debug.apk`
 - `update-manifest.sample.json`
 - `NeonDrift-source.zip`
 
-Farklı bir repo adı kullanırsan **Ayarlar → Manifest adresi** kısmına `https://api.github.com/repos/<KULLANICI>/<REPO>/releases/latest` adresini yazabilirsin.
-
 ## Kontroller
-- **Kaydırma:** Parmağını ekranda sağa/sola kaydırarak drift direksiyonu.
+- **Kaydırma:** Parmağını ekranda sağa/sola kaydırarak akıcı drift direksiyonu.
 - **Dokunma:** Ekranın sol/sağ yarısına dokunarak şerit değiştirme.
 - **Nitro:** %100 dolunca sağ alttaki **NITRO!** düğmesine veya ekrana çift dokun.
