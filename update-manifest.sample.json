@@ -1,8 +1,8 @@
 {
-  "version_code": 10201,
-  "version_name": "1.2.1",
-  "changelog_tr": "• Titreşim düzeltildi (Android 12-14 VibratorManager, AudioAttributes ve güçlü darbe/yakın geçiş/nitro titreşim profilleri)\n• Gerçekçi 256x256 asfalt dokusu: çok ölçekli agrega taşları, zift çatlakları, çift sarı orta şerit, kedi gözü reflektörler ve yağmur ızgaraları\n• Yenilenen gerçekçi araç modelleri: 6 farklı spor otomobil (kokpit içi, kapı çizgileri, plaka, difüzör, GT kanat) ve sarı taksi dahil 4 trafik aracı\n• Yeniden tasarlanan modern motorsport menüsü ve üstte öne çıkan 'Yapan kişi: Enes Sayar' imzası + 4'lü Gündüz/Sabah/Akşam/Gece çubuğu",
-  "changelog_en": "• Fixed Android vibration across API 23-34 (VibratorManager, AudioAttributes USAGE_GAME, amplitude fallback & tuned tactile patterns)\n• Overhauled 256x256 tarmac asphalt with multi-scale gravel, hairline tar cracks, double amber center divider, cat's-eye studs and storm grates\n• Upgraded all 6 sculpted player cars (cockpit interior, door seams, plates, model-specific spoilers/exhausts) and 4 traffic vehicles including yellow taxi\n• Redesigned motorsport main menu with prominent 'Yapan kişi: Enes Sayar' badge and 4-segment Day/Morning/Dusk/Night bar",
-  "apk_url": "https://github.com/Elyntr47/NeonDrift/releases/download/v1.2.1/NeonDrift-debug.apk",
-  "sha256": "4d0da9870ba65e649563c2d0bfc10a50eb98de820cdbc7fedfe2e5722188ff7a"
+  "version_code": 10300,
+  "version_name": "1.3.0",
+  "changelog_tr": "• Aynı Wi-Fi'da kod ile çok oyunculu yarış (LanRaceManager): 4 haneli oda koduyla lobi oluşturma/katılma, UDP otomatik bulma, KOD@IP yedeği, canlı rakip araç ve 1.500m bitiş kemeri\n• Daha yakın takip kamerası, duvar duvara bitişik 3D apartman sıraları ve gruplar halinde yürüyen yayalar\n• Gerçek spor araba modelleri: GT-R R35, M4 GT, 911 GT3, Supra MK5, Huracan, SF90\n• Analog + dijital hız göstergesi (ibreli km/h kadran, vites G1-G6)\n• Çift basma (%50+ Nitro), basılı tutarak sağ/sol sürüş, basılı tutarak Nitro ve 2 parmakla Fren + Siyah/Beyaz menü teması",
+  "changelog_en": "• Same-Wi-Fi LAN multiplayer racing with 4-character room code (create/join lobby, UDP auto-discovery, CODE@IP fallback, live rival car & 1,500m finish arch)\n• Closer chase camera, seamless wall-to-wall connected 3D apartment blocks & grouped pedestrians\n• Recognizable real-life sports car models: GT-R R35, M4 GT, 911 GT3, Supra MK5, Huracan, SF90\n• Circular analog + digital speedometer gauge (km/h needle, redline arc, gears G1-G6)\n• Double-tap Nitro (≥50%), hold left/right to steer, hold NITRO for continuous boost, 2-finger hold brake & Black/White UI theme",
+  "apk_url": "https://github.com/Elyntr47/NeonDrift/releases/download/v1.3.0/NeonDrift-debug.apk",
+  "sha256": "a55aa7526d609fe3f409443503d983ff2d5502e128fbf2173ac7a64ef020616f"
 }
